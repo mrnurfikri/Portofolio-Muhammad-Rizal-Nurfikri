@@ -1451,5 +1451,59 @@
             }, 300);
         })();
     </script>
+    <!-- ========== TAMBAHAN: BOOTCAMP + FINAL PROJECT (tempel tepat di atas </body>) ========== -->
+<script>
+(function () {
+    var container = document.getElementById('certContainer');
+    var modalBody = document.querySelector('#certModal .cert-modal-body');
+    if (!container || !modalBody) return;
+
+    var certFile = 'sertifikat-bolehbelajar-performance-specialist.pdf';
+    var projectFile = 'tugas-akhir-bimbel-murika.pdf';
+    var title = 'Performance Marketing Specialist Bootcamp';
+
+    // Item modal ditaruh paling bawah, jadi index sertifikat lama tidak bergeser
+    var index = modalBody.querySelectorAll('.cert-item').length;
+    modalBody.insertAdjacentHTML('beforeend', `
+        <div class="cert-item" style="display:none;">
+            <p class="cert-item-title">${title}</p>
+            <p class="cert-item-subtitle">Boleh Belajar · Batch 24 · 11 Sep – 16 Des 2026</p>
+            <div class="cert-item-frame">
+                <iframe src="${certFile}#toolbar=0&navpanes=0&view=FitH" title="Certificate: ${title}" loading="lazy"></iframe>
+            </div>
+            <a href="${certFile}" target="_blank" class="btn btn-secondary">Open full certificate &amp; transcript</a>
+        </div>`);
+
+    // Card baru tampil paling depan
+    container.insertAdjacentHTML('afterbegin', `
+        <div class="carousel-card">
+            <div class="portfolio-card">
+                <div class="card-image" style="background:transparent;border-bottom:1px solid var(--border);">🏆</div>
+                <div class="card-content">
+                    <h3 class="card-title">${title}</h3>
+                    <div class="card-meta"><span class="card-tag">Boleh Belajar</span><span class="card-tag">Bootcamp</span></div>
+                    <p class="card-description">Final group project (team of 5): a paid ads campaign for Bimbel Murika, a tutoring center, using Meta Ads (leads) and TikTok Ads (awareness).</p>
+                    <div class="insight-box">
+                        <strong>Final Project Results:</strong>
+                        <ul>
+                            <li>Meta Ads: 46 WhatsApp conversations (target 17)</li>
+                            <li>Cost per message Rp 8,690 (target Rp 23,000)</li>
+                            <li>TikTok Ads: 115K video views, 27K 6-second views</li>
+                        </ul>
+                    </div>
+                    <div class="card-stats">
+                        <div class="card-stat"><span class="card-stat-value">93</span><span class="card-stat-label">Final Grade</span></div>
+                        <div class="card-stat"><span class="card-stat-value">94.83</span><span class="card-stat-label">Final Project</span></div>
+                        <div class="card-stat"><span class="card-stat-value">2026</span><span class="card-stat-label">Year</span></div>
+                    </div>
+                    <div style="margin-top:1rem;display:flex;gap:0.5rem;">
+                        <a href="javascript:void(0)" onclick="openCertModal(${index})" class="btn btn-secondary" style="flex:1;padding:0.5rem;font-size:0.75rem;">📄 Certificate</a>
+                        <a href="${projectFile}" target="_blank" class="btn btn-secondary" style="flex:1;padding:0.5rem;font-size:0.75rem;">📊 Final Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>`);
+})();
+</script>
 </body>
 </html>
