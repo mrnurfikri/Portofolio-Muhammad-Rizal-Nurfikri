@@ -539,7 +539,7 @@
             </div>
             <div style="display: flex; flex-direction: column; gap: 1rem;">
                 <p style="color: var(--accent); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 3px; font-weight: 600; margin-bottom: 0.5rem;">Experience</p>
-                <div style="background: var(--card-bg); border: none; box-shadow: var(--shadow); border-radius: 12px; padding: 1.25rem; transition: border-color 0.3s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'"><div style="display: flex; align-items: flex-start; gap: 1rem;"><span style="font-size:1.5rem;">🏥</span><div><p style="font-weight:600;color:var(--text-primary);font-size:0.9rem;">Marketing Affiliate</p><p style="color:var(--accent);font-size:0.75rem;">Lamina Hospital · Mar 2026 – Present</p><p style="color:var(--text-secondary);font-size:0.82rem;">Building physician database, field visits, and designing creative marketing strategies for patient volume targets.</p></div></div></div>
+                <div style="background: var(--card-bg); border: none; box-shadow: var(--shadow); border-radius: 12px; padding: 1.25rem; transition: border-color 0.3s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'"><div style="display: flex; align-items: flex-start; gap: 1rem;"><span style="font-size:1.5rem;">🏥</span><div><p style="font-weight:600;color:var(--text-primary);font-size:0.9rem;">Marketing Affiliate</p><p style="color:var(--accent);font-size:0.75rem;">Lamina Hospital · Mar 2026 – Oct 2026</p><p style="color:var(--text-secondary);font-size:0.82rem;">Building physician database, field visits, and designing creative marketing strategies for patient volume targets.</p></div></div></div>
                 <div style="background: var(--card-bg); border: none; box-shadow: var(--shadow); border-radius: 12px; padding: 1.25rem; transition: border-color 0.3s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'"><div style="display: flex; align-items: flex-start; gap: 1rem;"><span style="font-size:1.5rem;">💊</span><div><p style="font-weight:600;color:var(--text-primary);font-size:0.9rem;">Medical Sales Representative</p><p style="color:var(--accent);font-size:0.75rem;">PT Novell Pharmaceutical · Aug–Oct 2025</p><p style="color:var(--text-secondary);font-size:0.82rem;">Maintained 8 outlets, built relationships with 60+ doctors, introduced 60+ pharmaceutical products.</p></div></div></div>
                 <div style="background: var(--card-bg); border: none; box-shadow: var(--shadow); border-radius: 12px; padding: 1.25rem; transition: border-color 0.3s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'"><div style="display: flex; align-items: flex-start; gap: 1rem;"><span style="font-size:1.5rem;">📱</span><div><p style="font-weight:600;color:var(--text-primary);font-size:0.9rem;">Digital Content Creator</p><p style="color:var(--accent);font-size:0.75rem;">Freelance · Nov 2024 – Jan 2026</p><p style="color:var(--text-secondary);font-size:0.82rem;">Managed multi-brand social media accounts, content strategy, performance analysis, and paid campaigns.</p></div></div></div>
                 <div style="background: var(--card-bg); border: none; box-shadow: var(--shadow); border-radius: 12px; padding: 1.25rem; transition: border-color 0.3s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border)'"><div style="display: flex; align-items: flex-start; gap: 1rem;"><span style="font-size:1.5rem;">🎓</span><div><p style="font-weight:600;color:var(--text-primary);font-size:0.9rem;">Bachelor of Management · GPA 3.70/4.00</p><p style="color:var(--accent);font-size:0.75rem;">Universitas Pendidikan Indonesia · 2019–2023</p><p style="color:var(--text-secondary);font-size:0.82rem;">Marketing focus. Participated in Kampus Merdeka, entrepreneurship projects, and organizational activities.</p></div></div></div>
@@ -1451,7 +1451,7 @@
             }, 300);
         })();
     </script>
-  <!-- ========== TAMBAHAN: BOOTCAMP + FINAL PROJECT (tempel tepat di atas </body>) ========== -->
+<!-- ========== TAMBAHAN: BOOTCAMP + FINAL PROJECT (tempel tepat di atas </body>) ========== -->
 <script>
 (function () {
     var container = document.getElementById('certContainer');
@@ -1491,9 +1491,13 @@
                             <li>TikTok Ads: 115K video views, 27K 6-second views</li>
                         </ul>
                     </div>
-                    <div style="margin-top:auto;padding-top:1rem;display:flex;gap:0.5rem;">
-                        <a href="javascript:void(0)" onclick="openCertModal(${index})" class="btn btn-secondary" style="flex:1;padding:0.5rem;font-size:0.75rem;">📄 Certificate</a>
-                        <a href="${projectFile}" target="_blank" class="btn btn-secondary" style="flex:1;padding:0.5rem;font-size:0.75rem;">📊 Final Project</a>
+                    <div class="card-stats">
+                        <div class="card-stat"><span class="card-stat-value">2026</span><span class="card-stat-label">Year</span></div>
+                        <div class="card-stat"><span class="card-stat-value">Boleh Belajar</span><span class="card-stat-label">Issuer</span></div>
+                    </div>
+                    <div style="margin-top:1rem;display:flex;gap:0.5rem;">
+                        <a href="javascript:void(0)" onclick="openCertModal(${index})" class="btn btn-secondary" style="flex:1;padding:0.5rem 0.25rem;font-size:0.75rem;letter-spacing:0;white-space:nowrap;">📄 Certificate</a>
+                        <a href="${projectFile}" target="_blank" class="btn btn-secondary" style="flex:1;padding:0.5rem 0.25rem;font-size:0.75rem;letter-spacing:0;white-space:nowrap;">📊 Final Project</a>
                     </div>
                 </div>
             </div>
